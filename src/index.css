@@ -1538,6 +1538,72 @@ header {
 .x-rev-total span { font-size: var(--fs-sm); }
 .x-rev-program { padding: 18px 0; border-top: 1px solid var(--divider); }
 .x-rev-program-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+
+.nav-hamburger { display: none; }
+
+@media (max-width: 988px) {
+  .site-sidebar {
+    position: sticky;
+    isolation: isolate;
+  }
+
+  .sidebar-inner {
+    position: relative;
+  }
+
+  .sidebar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    min-width: 0;
+    padding: 8px 12px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--divider);
+  }
+
+  .site-sidebar.is-open .sidebar-links {
+    display: flex;
+  }
+
+  .sidebar-links li {
+    width: 100%;
+  }
+
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    height: auto;
+    min-height: 48px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+  }
+
+  .sidebar-link-label {
+    display: inline;
+  }
+
+  .nav-hamburger {
+    display: inline-flex;
+  }
+
+  .sidebar-brand {
+    margin-right: auto;
+  }
+
+  .lang-switcher,
+  .theme-toggle,
+  .nav-hamburger {
+    flex-shrink: 0;
+  }
+}
 .x-rev-program-heading h3 { margin: 0; font-size: 17px; font-weight: 700; }
 .x-rev-status { padding: 3px 9px; border: 1px solid var(--divider); border-radius: 16px; color: var(--text-secondary); font-size: 12px; }
 .x-rev-program-total { margin: 9px 0 0; font-size: 20px; font-weight: 800; }
