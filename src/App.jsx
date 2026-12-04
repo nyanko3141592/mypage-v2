@@ -66,6 +66,10 @@ function App() {
           </Routes>
           <footer className="site-footer">
             <p className="footer-copy">{t.stayBrutal}</p>
+            <nav className="footer-legal">
+              <a href="/privacy/" className="footer-link">{t.privacyPolicy}</a>
+              <a href="/terms/" className="footer-link">{t.termsOfService}</a>
+            </nav>
             <div className="footer-links">
               <Link to="/works" className="icon-btn" aria-label={t.navWorks} title={t.navWorks}><LuLayers size={18} /></Link>
               <Link to="/media" className="icon-btn" aria-label={t.navMedia} title={t.navMedia}><LuNewspaper size={18} /></Link>

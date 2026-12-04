@@ -735,6 +735,12 @@ header {
   gap: var(--space-4);
 }
 
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
 .footer-links a,
 .footer-link {
   color: var(--text-secondary);
