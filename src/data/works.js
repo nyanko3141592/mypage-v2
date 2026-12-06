@@ -79,8 +79,20 @@ import detomaneImg from '../assets/projects/detomane.webp'
 import treeCandidateWindowImg from '../assets/projects/tree-candidate-window.jpg'
 import shukatsuPocketImg from '../assets/projects/shukatsu-pocket.jpg'
 import aistylistImg from '../assets/projects/aistylist.jpg'
+import sillIphoneInputModeImg from '../assets/projects/sill-iphone-input-mode.webp'
 
 export const allWorksData = [
+    {
+        id: "sill-iphone-input-mode",
+        title: "Sill iPhone入力モード",
+        category: "Software",
+        tags: ["iOS", "Trackpad", "Keyboard"],
+        descJa: "Saffsanity/sillのフォーク。iPhoneを横持ちの入力専用端末にして、トラックパッド兼キーボードとして使える。iPadなど別のクライアントを画面として使い、同じMacを操作できる。",
+        descEn: "A fork of Saffsanity/sill. It adds an input-only mode that turns an iPhone held sideways into a trackpad and keyboard, so you can use another client such as an iPad as the display and control the same Mac.",
+        image: sillIphoneInputModeImg,
+        twitterId: "2128495564899922322",
+        githubUrl: "https://github.com/nyanko3141592/sill"
+    },
     {
         id: "echo-pop-holder",
         title: "Echo Popホルダー",
