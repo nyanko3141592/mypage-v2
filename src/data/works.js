@@ -79,8 +79,44 @@ import detomaneImg from '../assets/projects/detomane.webp'
 import treeCandidateWindowImg from '../assets/projects/tree-candidate-window.jpg'
 import shukatsuPocketImg from '../assets/projects/shukatsu-pocket.jpg'
 import aistylistImg from '../assets/projects/aistylist.jpg'
+import screenshotPelicanImg from '../assets/projects/screenshot-pelican.jpg'
+import docupugImg from '../assets/projects/docupug.jpg'
+import cardportImg from '../assets/projects/cardport.jpg'
 
 export const allWorksData = [
+    {
+        id: "screenshot-pelican",
+        title: "スクショペリカン - 写真の容量を空ける",
+        category: "Software",
+        tags: ["iOS", "Photos", "Utility"],
+        descJa: "スクリーンショットだけをアプリ内に移して整理するiOSアプリ。取り込んだスクショはカメラロールから削除でき、写真ライブラリとiCloudの容量を空けられる。文字認識による全文検索やタグ分けに対応し、保存は端末内のみ。",
+        descEn: "An iOS app that moves screenshots into the app and organizes them. Imported screenshots can be deleted from the camera roll, freeing photo library and iCloud space. Full-text search via OCR and tagging, with everything stored on-device.",
+        image: screenshotPelicanImg,
+        twitterId: null,
+        url: "https://apps.apple.com/jp/app/id6839203208"
+    },
+    {
+        id: "cardport",
+        title: "CardPort — AIエージェント名刺管理",
+        category: "Software",
+        tags: ["iOS", "OCR", "AI Agent"],
+        descJa: "名刺を撮影して連絡先を整理するiOSアプリ。読み取った氏名や会社名などを確認・編集でき、Google Driveを通じてClaudeなどのAIエージェントが検索・要約できる形で渡せる。",
+        descEn: "An iOS app that photographs business cards and organizes contacts. Recognized names and companies can be reviewed and edited, and cards are handed over via Google Drive in a form AI agents like Claude can search and summarize.",
+        image: cardportImg,
+        twitterId: null,
+        url: "https://apps.apple.com/jp/app/id6838116863"
+    },
+    {
+        id: "docupug",
+        title: "DocuPug",
+        category: "Software",
+        tags: ["iOS", "OCR", "AI Agent"],
+        descJa: "請求書や契約書などの紙書類をスキャンして管理するiOSアプリ。撮影すると台形補正とOCRを自動で行い、全文テキストとして保存する。Google Driveへ同期すると、ClaudeなどのAIエージェントが読める形で書き出せる。",
+        descEn: "An iOS app that scans and manages paper documents such as invoices and contracts. Captures are automatically corrected and OCR'd into full text. With Google Drive sync, documents are exported in a form AI agents like Claude can read.",
+        image: docupugImg,
+        twitterId: null,
+        url: "https://apps.apple.com/jp/app/id6838142196"
+    },
     {
         id: "echo-pop-holder",
         title: "Echo Popホルダー",
@@ -143,7 +179,7 @@ export const allWorksData = [
     },
     {
         id: "mekakushi-neko",
-        title: "めかくし猫",
+        title: "顔隠しモザイク",
         category: "Software",
         tags: ["iOS", "Privacy", "Video"],
         descJa: "写真や動画の顔・ナンバープレートを検出し、モザイク・ぼかし・塗りつぶしで隠すiOSアプリ。動画では動く顔を自動で追跡し、処理は端末内で完結する。",
