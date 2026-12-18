@@ -84,7 +84,20 @@ import screenshotPelicanImg from '../assets/projects/screenshot-pelican.jpg'
 import docupugImg from '../assets/projects/docupug.jpg'
 import cardportImg from '../assets/projects/cardport.jpg'
 
+import azookeyGboardQwertyImg from '../assets/projects/azookey-gboard-qwerty.webp'
+
 export const allWorksData = [
+    {
+        id: "azookey-gboard-qwerty",
+        title: "azooKey Gboard風QWERTYカスタムタブ",
+        category: "Software",
+        tags: ["iOS", "azooKey", "Keyboard"],
+        descJa: "azooKey用のGboard風QWERTYカスタムタブ（Custard JSON）。オリジナル版・Gboard完全コピー版・iPad分割キーボード向けの3種を収録し、フリックや専用記号面で数字・記号を入力できる。",
+        descEn: "Gboard-style QWERTY custom tabs (Custard JSON) for azooKey. Includes three variants—an original layout, a faithful Gboard copy, and an iPad split-keyboard layout—supporting flick input and dedicated symbol pages for digits and symbols.",
+        image: azookeyGboardQwertyImg,
+        twitterId: "2133847444136047043",
+        githubUrl: "https://github.com/nyanko3141592/azookey-gboard-qwerty"
+    },
     {
         id: "sill-iphone-input-mode",
         title: "Sill iPhone入力モード",
