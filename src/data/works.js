@@ -86,7 +86,31 @@ import cardportImg from '../assets/projects/cardport.jpg'
 
 import azookeyGboardQwertyImg from '../assets/projects/azookey-gboard-qwerty.webp'
 
+import heyChibiImg from '../assets/projects/hey-chibi.webp'
+import cameraPhoneShapeJigImg from '../assets/projects/camera-phone-shape-jig.webp'
+
 export const allWorksData = [
+    {
+        id: "camera-phone-shape-jig",
+        title: "カメラのスマホ型ジグ",
+        category: "Hardware",
+        tags: ["3D Printing", "Camera"],
+        descJa: "カメラをスマホ型にするジグ。カメラを固定するときにスマホの形のほうが楽だと考えて作った。",
+        descEn: "A jig that turns a camera into a smartphone shape. It was made on the idea that a phone shape makes the camera easier to mount.",
+        image: cameraPhoneShapeJigImg,
+        twitterId: "2135536633432928675"
+    },
+    {
+        id: "hey-chibi",
+        title: "HeyChibi",
+        category: "Software",
+        tags: ["macOS", "Voice Assistant", "Muse"],
+        descJa: "Mac miniをAlexaのように使える日本語の音声アシスタント。音声認識と読み上げはchibi-asr・chibi-ttsでローカル処理し、Museにつないで操作する。",
+        descEn: "A Japanese voice assistant that lets you use a Mac mini like Alexa. Speech recognition and speech output run locally with chibi-asr and chibi-tts, and it connects to Muse for control.",
+        image: heyChibiImg,
+        twitterId: "2135180358094360791",
+        githubUrl: "https://github.com/nyanko3141592/hey-chibi"
+    },
     {
         id: "azookey-gboard-qwerty",
         title: "azooKey Gboard風QWERTYカスタムタブ",
