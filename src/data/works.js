@@ -16,6 +16,7 @@ import hourglassImg from '../assets/projects/hourglass.jpeg'
 import echoPopHolderImg from '../assets/projects/echo-pop-holder.webp'
 import museNotificationBadgeImg from '../assets/projects/muse-notification-badge.webp'
 import drainCoverImg from '../assets/projects/drain-cover.webp'
+import bathtubDrainCatcherImg from '../assets/projects/bathtub-drain-catcher.webp'
 import rayneoIoClientImg from '../assets/projects/rayneo-io-client.webp'
 import dopagakiImeImg from '../assets/projects/dopagaki-ime.webp'
 import mekakushiNekoImg from '../assets/projects/mekakushi-neko.webp'
@@ -90,6 +91,16 @@ import heyChibiImg from '../assets/projects/hey-chibi.webp'
 import cameraPhoneShapeJigImg from '../assets/projects/camera-phone-shape-jig.webp'
 
 export const allWorksData = [
+    {
+        id: "bathtub-drain-catcher",
+        title: "浴槽排水口キャッチャー",
+        category: "Hardware",
+        tags: ["3D Printing", "Home"],
+        descJa: "3Dプリンターで作る浴槽の排水口用キャッチャー。ハニカム状の円盤型で、材料費は1個あたり2円未満。",
+        descEn: "A hair catcher for a bathtub drain, made with a 3D printer. It is a honeycomb disc, and the material costs less than 2 yen each.",
+        image: bathtubDrainCatcherImg,
+        twitterId: "2135988064262787126"
+    },
     {
         id: "camera-phone-shape-jig",
         title: "カメラのスマホ型ジグ",
