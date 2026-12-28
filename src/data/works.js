@@ -17,6 +17,7 @@ import echoPopHolderImg from '../assets/projects/echo-pop-holder.webp'
 import museNotificationBadgeImg from '../assets/projects/muse-notification-badge.webp'
 import drainCoverImg from '../assets/projects/drain-cover.webp'
 import bathtubDrainCatcherImg from '../assets/projects/bathtub-drain-catcher.webp'
+import museNotifyRelayImg from '../assets/projects/muse-notify-relay.webp'
 import rayneoIoClientImg from '../assets/projects/rayneo-io-client.webp'
 import dopagakiImeImg from '../assets/projects/dopagaki-ime.webp'
 import mekakushiNekoImg from '../assets/projects/mekakushi-neko.webp'
@@ -91,6 +92,17 @@ import heyChibiImg from '../assets/projects/hey-chibi.webp'
 import cameraPhoneShapeJigImg from '../assets/projects/camera-phone-shape-jig.webp'
 
 export const allWorksData = [
+    {
+        id: "muse-notify-relay",
+        title: "muse-notify-relay",
+        category: "Software",
+        tags: ["Muse", "macOS", "Coding Agents", "OSS"],
+        descJa: "MuseからCodexやClaudeなどのコーディングエージェントに投げたタスクが、完了しても気づかれずに放置される問題を解決するmacOS向けのOSS。レーンの完了報告を独立に検証し、Muse Gadget SDKを通じてMuseへプッシュ通知する。",
+        descEn: "A macOS open-source tool that solves the problem of tasks sent from Muse to coding agents such as Codex and Claude sitting unnoticed after they finish. It independently verifies a lane's completion report and sends a push notification to Muse through the Muse Gadget SDK.",
+        image: museNotifyRelayImg,
+        twitterId: "2137378093568586119",
+        githubUrl: "https://github.com/nyanko3141592/muse-notify-relay"
+    },
     {
         id: "bathtub-drain-catcher",
         title: "浴槽排水口キャッチャー",
