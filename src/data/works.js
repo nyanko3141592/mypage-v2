@@ -90,8 +90,19 @@ import azookeyGboardQwertyImg from '../assets/projects/azookey-gboard-qwerty.web
 
 import heyChibiImg from '../assets/projects/hey-chibi.webp'
 import cameraPhoneShapeJigImg from '../assets/projects/camera-phone-shape-jig.webp'
+import magneticNameTagImg from '../assets/projects/magnetic-name-tag.webp'
 
 export const allWorksData = [
+    {
+        id: "magnetic-name-tag",
+        title: "マグネット式の名札",
+        category: "Hardware",
+        tags: ["3D Printing", "Magnet"],
+        descJa: "イベント用に3Dプリンターで作ったマグネット式の名札。印刷の途中で磁石を中に入れるので、接着剤なしで作れる。",
+        descEn: "A magnetic name tag for events, made with a 3D printer. Magnets are placed inside partway through printing, so no glue is needed.",
+        image: magneticNameTagImg,
+        twitterId: "2137605825984389203"
+    },
     {
         id: "muse-notify-relay",
         title: "muse-notify-relay",
